@@ -30,7 +30,7 @@ Examples:
 
 <img width="1784" height="300" alt="image" src="https://github.com/user-attachments/assets/425a61d4-fc9f-40c3-ad6f-47d301428692" />
 
-This type of noisy, varied dataset is typical in CTI — exactly where semantic search adds value.
+This type of noisy, varied dataset is typical in CTI - exactly where semantic search adds value.
 
 ## Schema and Spaces
 
